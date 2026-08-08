@@ -1,0 +1,8 @@
+{
+  "name": "Remix MatchFlow",
+  "description": "Accounts payable 3-way matching tool comparing Purchase Orders, Goods Received Notes, and Invoices from Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
