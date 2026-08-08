@@ -76,7 +76,7 @@ export const SheetUrlInput: React.FC<SheetUrlInputProps> = ({
             <div className="w-7 h-7 rounded-md bg-blue-50 text-blue-600 flex items-center justify-center">
               <FileSpreadsheet className="w-4 h-4" />
             </div>
-            <h2 className="text-base font-bold text-slate-900">Source Configuration & Connection</h2>
+            <h2 className="text-base font-bold text-slate-900">Data Source Integration</h2>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Provide a Google Sheet containing Purchase Orders, Goods Received Notes, and Invoices.
